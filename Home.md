@@ -1,5 +1,7 @@
 This is a **Minecraft Forge** mod for version 1.15.2 and change some **mushroom behaviour** and adds mushroom related **blocks, items and recipes**.
 
+![Logo](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/store.png)
+
 ## Behaviour:
 
 ### Huge Mushrooms
@@ -10,6 +12,8 @@ These blocks are configurable with the tags _extendedmushrooms:mushroom_growing_
 The blocks of a **Huge Mushroom** have also a changed behaviour. **Mushroom Stem Block** drops itself and can be used as a new wood type. **Brown and Red Mushroom Blocks** drop a related mushroom with a chance of 0.3 (with Fortune up to 0.9). With **Shears** or a tool with **Silk Touch** enchantment you can get the block itself. It can be used as **Wool** to craft for example a red or brown bed.
 
 ## Blocks:
+
+![Wood Type](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/wood.png)
 
 There are new blocks related to the new mushroom wood type:
 * Mushroom Button
@@ -24,14 +28,22 @@ There are new blocks related to the new mushroom wood type:
 
 ## Items:
 
+### Mushroom Spores
+
+![Mushroom Spores](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores.png)
+
+**Mushroom Spores** can be used to turn **Dirt** into **Mycelium** and turn **Cows** into **Mooshrooms**. Two of them can be crafted with a mushroom of any type.
+
+![Mushroom Spores Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores_crafting.png)
+
 ### Grilled Mushroom
 
 **Grilled Mushroom** is a new food item which generates **2 hunger** and **0.3 saturation**. It can be cooked at campfire, furnace and smoker.
 
+![Grilled Mushroom Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/grilled_mushroom_crafting.png)
+
 ### Mushroom Bread
 
-**Mushroom Bread** is a new food item which generates **5 hunger** and **0.3 saturation**. It can be crafted with 3 msuhrooms of any type.
+**Mushroom Bread** is a new food item which generates **5 hunger** and **0.3 saturation**. It can be crafted with 3 mushrooms of any type.
 
-### Mushroom Spores
-
-**Mushroom Spores** can be used to turn **Dirt** into **Mycelium** and turn **Cows** into **Mooshrooms**. Two of them can be crafted with a mushroom of any type.
+![Mushroom Bread Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_bread_crafting.png)
