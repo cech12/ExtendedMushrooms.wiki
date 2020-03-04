@@ -2,6 +2,10 @@ This is a **Minecraft Forge** mod for version 1.15.2 and change some **mushroom 
 
 ![Logo](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/store.png)
 
+## Installation
+
+To use all features, it is recommended to install [MixinBootstrap](https://www.curseforge.com/minecraft/mc-mods/mixinbootstrap).
+
 ## Behaviour:
 
 ### Huge Mushrooms
