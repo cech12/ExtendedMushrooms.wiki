@@ -4,7 +4,7 @@ This is a **Minecraft Forge** mod for version 1.15.2 and change some **mushroom 
 
 ## Installation
 
-To use all features, it is recommended to install [MixinBootstrap](https://www.curseforge.com/minecraft/mc-mods/mixinbootstrap).
+To use all features it is recommended to install [MixinBootstrap](https://www.curseforge.com/minecraft/mc-mods/mixinbootstrap).
 
 ## Behaviour:
 
