@@ -36,7 +36,7 @@ There are new blocks related to the new mushroom wood type:
 
 ![Mushroom Spores](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores.png)
 
-**Mushroom Spores** can be used to turn **Dirt** into **Mycelium** and turn **Cows** into **Mooshrooms**. Two of them can be crafted with a mushroom of any type.
+**Mushroom Spores** can be used to turn **Dirt** into **Mycelium** and turn **Cows** into **Mooshrooms** (right click). Two of them can be crafted with a mushroom of any type.
 
 ![Mushroom Spores Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores_crafting.png)
 
