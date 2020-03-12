@@ -6,10 +6,10 @@
 * Glowshroom Door
 * Glowshroom Fence
 * Glowshroom Fence Gate
-* Glshroom Pressure Plate
-* Glshroom Slab
-* Glshroom Stairs
-* Glshroom Trapdoor
+* Glowshroom Pressure Plate
+* Glowshroom Slab
+* Glowshroom Stairs
+* Glowshroom Trapdoor
 * Glowshroom Stem
 * Stripped Glowshroom Stem
 
