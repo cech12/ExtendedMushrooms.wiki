@@ -21,13 +21,13 @@ By placing 4 mushrooms in a 2x2 area, a mega mushroom can grow.
 
 ## Blocks:
 
-This mod adds multiple blocks to the game. For more details see at the following pages:
+This mod adds multiple blocks to the game. For more details see the following pages:
 
 * [Mushroom Wood](mushroom-wood)
 * [Glowshroom](glowshroom)
 
 ## Items:
 
-This mod adds some items to the game. For more details see at the following pages:
+This mod adds some items to the game. For more details see the following pages:
 
 * [Items](items)
