@@ -4,7 +4,7 @@
 
 ## Glowshroom Cap
 
-You can find Glowshroom Cap blocks on top of a big or mega Glowshroom. When breaking a Glowshroom Cap block it drops a Glowshroom by chance of 0.3 (with Fortune up to 0.9) and 1-2 [Glowstone Crumbs](items#glowstone-crumbs) (with Fortune up to 4). To optain a Glowshroom Cap block you need Shears or a tool with Silk Touch enchantment. A Glowshroom Cap block can be used as vanilla blue wool and you can craft these specific blocks:
+You can find Glowshroom Cap blocks on top of a big or mega Glowshroom. When breaking a Glowshroom Cap block it drops a Glowshroom by chance of 0.3 (with Fortune up to 0.9) and 1-2 [Glowstone Crumbs](#glowstone-crumbs) (with Fortune up to 4). To optain a Glowshroom Cap block you need Shears or a tool with Silk Touch enchantment. A Glowshroom Cap block can be used as vanilla blue wool and you can craft these specific blocks:
 
 * Glowshroom Cap Button
 * Glowshroom Cap Carpet
@@ -25,3 +25,13 @@ The stem of a big or mega Glowshroom can be used as wood. It can be stripped wit
 * Glowshroom Stairs
 * Glowshroom Trapdoor
 * Glowshroom Stem
+
+## Glowstone Crumbs
+
+**Glowstone Crumbs** can be optained by breaking [Glowshroom Caps](#glowshroom-cap) and can be crafted to Glowstone Dust.
+
+![Glowstone Crumbs to Dust](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/glowstone_crumbs_to_dust.png)
+
+Glowstone Dust can also be crafted back to 4 **Glowstone Crumbs**.
+
+![Glowstone Dust to Crumbs](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/glowstone_crumbs.png)
