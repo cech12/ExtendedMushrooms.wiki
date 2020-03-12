@@ -1,6 +1,6 @@
 ![Mushroom Sheeps](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_sheep.png)
 
-**Mushroom Sheep** is passive mob which spawns only in mushroom biomes.
+A **Mushroom Sheep** is a passive mob which spawns only in mushroom biomes.
 
 ## Behaviour
 **Mushroom Sheep** is a passive mob. It eat mycelium from ground (instead of grass) and can be fed with every mushroom which has the "forge:mushrooms" tag. Feeding a **Mushroom Sheep** with a mushroom changes its color to the color of the fed mushroom.
