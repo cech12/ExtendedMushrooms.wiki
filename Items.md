@@ -3,7 +3,7 @@
 
 ![Mushroom Spores](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores.png)
 
-**Mushroom Spores** can be used to turn **Sheeps** into **[Mushroom Sheeps](muhsroom-sheep)**, turn **Dirt** into **Mycelium** or turn **Cows** into **Mooshrooms** (right click). Two of them can be crafted with a mushroom of any type (Tag: "forge:mushrooms").
+**Mushroom Spores** can be used to turn **Sheeps** into **[Mushroom Sheeps](Mushroom-Sheep)**, turn **Dirt** into **Mycelium** or turn **Cows** into **Mooshrooms** (right click). Two of them can be crafted with a mushroom of any type (Tag: "forge:mushrooms").
 
 ![Mushroom Spores Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores_crafting.png)
 
