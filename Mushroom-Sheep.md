@@ -8,4 +8,4 @@ Supported colors: Red Mushroom, Brown Mushroom, Glowshroom
 Hint: When fed with another mushroom the color changes to brown.
 
 ## Spawn
-**Mushroom Sheep** only spawns naturally in mushroom biomes. A vanilla sheep can be turned into a **Mushroom Sheep** by using Mushroom Spores.
+**Mushroom Sheep** only spawns naturally in mushroom biomes. A vanilla sheep can be turned into a **Mushroom Sheep** by using [Mushroom Spores](https://github.com/cech12/ExtendedMushrooms/wiki/Items#mushroom-spores).
