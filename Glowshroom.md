@@ -1,6 +1,20 @@
-**Glowshroom** is a blue mushroom with yellow dots which emits light. Each related block has a **light value of 8**. **Glowshroom** has 3 different variants: small mushroom, big mushroom, mega mushroom.
+![Glowshroom Variants](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/glowshroom.png)
 
-## Related Stem Blocks
+**Glowshroom** is a blue mushroom with yellow dots which emits light. Each related block has a **light value of 8**. **Glowshroom** has 3 different variants: mushroom, big mushroom, mega mushroom.
+
+## Glowshroom Cap
+
+You can find Glowshroom Cap blocks on top of a big or mega Glowshroom. When breaking a Glowshroom Cap block it drops a Glowshroom by chance of 0.3 (with Fortune up to 0.9) and 1-2 [Glowstone Crumbs](items#glowstone-crumbs) (with Fortune up to 4). To optain a Glowshroom Cap block you need Shears or a tool with Silk Touch enchantment. A Glowshroom Cap block can be used as vanilla blue wool and you can craft these specific blocks:
+
+* Glowshroom Cap Button
+* Glowshroom Cap Carpet
+* Glowshroom Cap Pressure Plate (1x Wooden Pressure Plate, 1x Glowshroom Cap)
+
+## Glowshroom Wood
+
+![Glowshroom Wood](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/glowshroom_wood.png)
+
+The stem of a big or mega Glowshroom can be used as wood. It can be stripped with an axe to **Stripped Glowshroom Stem**. These two block can be crafted to **Glowshroom Planks**. These can be used as vanilla wood and you can craft these specific blocks:
 
 * Glowshroom Button
 * Glowshroom Door
@@ -11,11 +25,3 @@
 * Glowshroom Stairs
 * Glowshroom Trapdoor
 * Glowshroom Stem
-* Stripped Glowshroom Stem
-
-## Related Cap Blocks
-
-* Glowshroom Cap
-* Glowshroom Cap Button
-* Glowshroom Cap Carpet
-* Glowshroom Cap Pressure Plate
