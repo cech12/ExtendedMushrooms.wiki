@@ -1,3 +1,5 @@
+![Mushroom Sheeps](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_sheep.png)
+
 **Mushroom Sheep** is passive mob which spawns only in mushroom biomes.
 
 ## Behaviour
@@ -8,4 +10,4 @@ Supported colors: Red Mushroom, Brown Mushroom, Glowshroom
 Hint: When fed with another mushroom the color changes to brown.
 
 ## Spawn
-**Mushroom Sheep** only spawns naturally in mushroom biomes. A vanilla sheep can be turned into a **Mushroom Sheep** by using [Mushroom Spores](https://github.com/cech12/ExtendedMushrooms/wiki/Items#mushroom-spores).
+**Mushroom Sheep** only spawns naturally in mushroom biomes. A vanilla sheep can be turned into a **Mushroom Sheep** by using [Mushroom Spores](items#mushroom-spores).
