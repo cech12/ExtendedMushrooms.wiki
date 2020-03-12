@@ -19,6 +19,10 @@ The blocks of a **Huge Mushroom** have also a changed behaviour. **Mushroom Stem
 
 By placing 4 mushrooms in a 2x2 area, a mega mushroom can grow.  
 
+## Entities:
+
+[Mushroom Sheeps](mushroom-sheep) is added to the game.
+
 ## Blocks:
 
 This mod adds multiple blocks to the game. For more details see the following pages:
