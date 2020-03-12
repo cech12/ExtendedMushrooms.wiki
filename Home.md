@@ -29,6 +29,7 @@ This mod adds multiple blocks to the game. For more details see the following pa
 
 * [Mushroom Wood](mushroom-wood)
 * [Glowshroom](glowshroom)
+* Infested Grass (foliage that is generated in mushroom biomes)
 
 ## Items:
 
