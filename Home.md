@@ -21,7 +21,7 @@ By placing 4 mushrooms in a 2x2 area, a mega mushroom can grow.
 
 ## Entities:
 
-[Mushroom Sheeps](mushroom-sheep) is added to the game.
+[Mushroom Sheeps](mushroom-sheep) are added to the game.
 
 ## Blocks:
 
