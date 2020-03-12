@@ -15,39 +15,19 @@ These blocks are configurable with the tags _extendedmushrooms:mushroom_growing_
 
 The blocks of a **Huge Mushroom** have also a changed behaviour. **Mushroom Stem Block** drops itself and can be used as a new wood type. **Brown and Red Mushroom Blocks** drop a related mushroom with a chance of 0.3 (with Fortune up to 0.9). With **Shears** or a tool with **Silk Touch** enchantment you can get the block itself. It can be used as **Wool** to craft for example a red or brown bed.
 
+### Mega Mushrooms
+
+By placing 4 mushrooms in a 2x2 area, a mega mushroom can grow.  
+
 ## Blocks:
 
-![Wood Type](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/wood.png)
+This mod adds multiple blocks to the game. For more details see at the following pages:
 
-There are new blocks related to the new mushroom wood type:
-* Mushroom Button
-* Mushroom Door
-* Mushroom Fence
-* Mushroom Fence Gate
-* Mushroom Pressure Plate
-* Mushroom Slab
-* Mushroom Stairs
-* Mushroom Trapdoor
-* Stripped Mushroom Stem
+* [Mushroom Wood](mushroom-wood)
+* [Glowshroom](glowshroom)
 
 ## Items:
 
-### Mushroom Spores
+This mod adds some items to the game. For more details see at the following pages:
 
-![Mushroom Spores](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores.png)
-
-**Mushroom Spores** can be used to turn **Dirt** into **Mycelium** and turn **Cows** into **Mooshrooms** (right click). Two of them can be crafted with a mushroom of any type.
-
-![Mushroom Spores Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores_crafting.png)
-
-### Grilled Mushroom
-
-**Grilled Mushroom** is a new food item which generates **2 hunger** and **0.3 saturation**. It can be cooked at campfire, furnace and smoker.
-
-![Grilled Mushroom Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/grilled_mushroom_crafting.png)
-
-### Mushroom Bread
-
-**Mushroom Bread** is a new food item which generates **5 hunger** and **0.3 saturation**. It can be crafted with 3 mushrooms of any type.
-
-![Mushroom Bread Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_bread_crafting.png)
+* [Items](items)
