@@ -1,0 +1,20 @@
+
+### Mushroom Spores
+
+![Mushroom Spores](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores.png)
+
+**Mushroom Spores** can be used to turn **Dirt** into **Mycelium** and turn **Cows** into **Mooshrooms** (right click). Two of them can be crafted with a mushroom of any type.
+
+![Mushroom Spores Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_spores_crafting.png)
+
+### Grilled Mushroom
+
+**Grilled Mushroom** is a new food item which generates **2 hunger** and **0.3 saturation**. It can be cooked at campfire, furnace and smoker.
+
+![Grilled Mushroom Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/grilled_mushroom_crafting.png)
+
+### Mushroom Bread
+
+**Mushroom Bread** is a new food item which generates **5 hunger** and **0.3 saturation**. It can be crafted with 3 mushrooms of any type.
+
+![Mushroom Bread Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_bread_crafting.png)
