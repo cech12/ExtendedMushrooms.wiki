@@ -34,4 +34,5 @@ This mod adds multiple blocks to the game. For more details see the following pa
 
 This mod adds some items to the game. For more details see the following pages:
 
+* [Glowstone Crumbs](glowshroom#glowstone-crumbs)
 * [Items](items)
