@@ -14,7 +14,7 @@ You can find Glowshroom Cap blocks on top of a big or mega Glowshroom. When brea
 
 ![Glowshroom Wood](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/glowshroom_wood.png)
 
-The stem of a big or mega Glowshroom can be used as wood. It can be stripped with an axe to **Stripped Glowshroom Stem**. These two block can be crafted to **Glowshroom Planks**. These can be used as vanilla wood and you can craft these specific blocks:
+The stem of a big or mega Glowshroom can be used as wood. It can be stripped with an axe to **Stripped Glowshroom Stem**. These two blocks can be crafted to **Glowshroom Planks**. These can be used as vanilla wood and you can craft these specific blocks:
 
 * Glowshroom Button
 * Glowshroom Door
@@ -24,7 +24,6 @@ The stem of a big or mega Glowshroom can be used as wood. It can be stripped wit
 * Glowshroom Slab
 * Glowshroom Stairs
 * Glowshroom Trapdoor
-* Glowshroom Stem
 
 ## Glowstone Crumbs
 
