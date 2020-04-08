@@ -29,6 +29,8 @@ This mod adds multiple blocks to the game. For more details see the following pa
 
 * [Mushroom Wood](mushroom-wood)
 * [Glowshroom](glowshroom)
+* [Poisonous Mushroom](poisonous-mushroom)
+* Infested Flower (foliage that is generated in mushroom biomes) (brown color)
 * Infested Grass (foliage that is generated in mushroom biomes)
 
 ## Items:
