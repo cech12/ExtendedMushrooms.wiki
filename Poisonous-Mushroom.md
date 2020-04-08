@@ -12,7 +12,7 @@ A **Tipped Arrow (Poison)** can be crafted with a **Poisonous Mushroom** and an 
 
 ![Tipped Arrow (Poison)](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/poisonous_mushroom_tipped_arrow.png)
 
-A **Potion with Poison effect** can be brewed at Brewing Stand with and **Awkward Potion** and a **Poisonous Mushroom**.
+A **Potion with Poison effect** can be brewed at Brewing Stand with **Awkward Potions** and a **Poisonous Mushroom**.
 
 ![Potion with Poison effect](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/poisonous_mushroom_potion.png)
 
