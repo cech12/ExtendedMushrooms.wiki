@@ -2,6 +2,14 @@
 
 **Glowshroom** is a blue mushroom with yellow dots which emits light. Each related block has a **light value of 8**. **Glowshroom** has 3 different variants: mushroom, big mushroom, mega mushroom.
 
+## Glowshroom Usage
+
+**Glowshroom** can be used in some crafting recipes. 
+
+A **Tipped Arrow (Nightvision)** can be crafted with a **Glowshroom** and an **Arrow**.
+
+![Tipped Arrow (Nightvision)](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/glowshroom_tipped_arrow.png)
+
 ## Glowshroom Cap
 
 You can find Glowshroom Cap blocks on top of a big or mega Glowshroom. When breaking a Glowshroom Cap block it drops a Glowshroom by chance of 0.3 (with Fortune up to 0.9) and 1-2 [Glowstone Crumbs](#glowstone-crumbs) (with Fortune up to 4). To optain a Glowshroom Cap block you need Shears or a tool with Silk Touch enchantment. A Glowshroom Cap block can be used as vanilla blue wool and you can craft these specific blocks:
