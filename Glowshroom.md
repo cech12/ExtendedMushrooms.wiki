@@ -12,7 +12,7 @@ A **Tipped Arrow (Nightvision)** can be crafted with a **Glowshroom** and an **A
 
 ## Glowshroom Cap
 
-You can find Glowshroom Cap blocks on top of a big or mega Glowshroom. When breaking a Glowshroom Cap block it drops a Glowshroom by chance of 0.3 (with Fortune up to 0.9) and 1-2 [Glowstone Crumbs](#glowstone-crumbs) (with Fortune up to 4). To optain a Glowshroom Cap block you need Shears or a tool with Silk Touch enchantment. A Glowshroom Cap block can be used as vanilla blue wool and you can craft these specific blocks:
+You can find Glowshroom Cap blocks on top of a big or mega Glowshroom. At night or in dark areas they spawn Nightvision effect clouds randomly on the ground below. When breaking a Glowshroom Cap block it drops a Glowshroom by chance of 0.3 (with Fortune up to 0.9) and 1-2 [Glowstone Crumbs](#glowstone-crumbs) (with Fortune up to 4). To optain a Glowshroom Cap block you need Shears or a tool with Silk Touch enchantment. A Glowshroom Cap block can be used as vanilla blue wool and you can craft these specific blocks:
 
 * Glowshroom Cap Button
 * Glowshroom Cap Carpet
