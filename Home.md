@@ -1,4 +1,4 @@
-This is a **Minecraft Forge** mod for version 1.15.2 and change some **mushroom behaviour** and adds mushroom related **blocks, items and recipes**.
+This is a **Minecraft Forge** mod for version 1.15.2 and change some **mushroom behaviour** and adds mushroom related **blocks, items, entities and recipes**.
 
 ![Logo](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/store.png)
 
