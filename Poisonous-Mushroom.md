@@ -2,7 +2,9 @@
 
 **Poisonous Mushroom** is a purple mushroom with green dots formed as skulls. **Poisonous Mushroom** has 3 different variants: mushroom, big mushroom, mega mushroom.
 
-## Poisonous Mushroom Usage
+## Poisonous Mushroom
+
+A **Poisonous Mushroom** spawns poison effect clouds at contact or after it has been broken.
 
 **Poisonous Mushroom** can be used in some crafting recipes. 
 
@@ -16,7 +18,7 @@ A **Potion with Poison effect** can be brewed at Brewing Stand with and **Awkwar
 
 ## Poisonous Mushroom Cap
 
-You can find Poisonous Mushroom Cap blocks on top of a big or mega Poisonous Mushroom. They spawn poison effect clouds  randomly on the ground below, at contact or after they has been broken. When breaking a Poisonous Mushroom Cap block it drops a Poisonous Mushroom by chance of 0.3 (with Fortune up to 0.9). To optain a Poisonous Mushroom Cap block you need Shears or a tool with Silk Touch enchantment. A Poisonous Mushroom Cap block can be used as vanilla purple wool and you can craft these specific blocks:
+You can find Poisonous Mushroom Cap blocks on top of a big or mega Poisonous Mushroom. They spawn poison effect clouds  randomly on the ground below, at contact or after they have been broken. When breaking a Poisonous Mushroom Cap block it drops a Poisonous Mushroom by chance of 0.3 (with Fortune up to 0.9). To optain a Poisonous Mushroom Cap block you need Shears or a tool with Silk Touch enchantment. A Poisonous Mushroom Cap block can be used as vanilla purple wool and you can craft these specific blocks:
 
 * Poisonous Mushroom Cap Button
 * Poisonous Mushroom Cap Carpet
