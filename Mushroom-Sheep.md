@@ -7,7 +7,7 @@ It can be fed with every mushroom which has the "forge:mushrooms" tag. Feeding a
 
 Supported colors: Red Mushroom, Brown Mushroom, [Glowshroom](glowshroom), [Poisonous Mushroom](poisonous-mushroom)
 
-**Hint**: When fed with not supported mushroom the color changes to brown. (will be fixed in version 1.3.0)
+**Hint**: When fed with not supported mushroom the color does not change.
 
 ## Spawn
 **Mushroom Sheep** only spawns naturally in mushroom biomes. A vanilla sheep can be turned into a **Mushroom Sheep** by using [Mushroom Spores](items#mushroom-spores) or when eating placed mushrooms from the ground.
