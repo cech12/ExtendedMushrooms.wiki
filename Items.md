@@ -9,12 +9,12 @@
 
 ### Grilled Mushroom
 
-**Grilled Mushroom** is a new food item which generates **2 hunger** and **0.3 saturation**. It can be cooked at campfire, furnace and smoker.
+**Grilled Mushroom** is a new food item which generates **2 hunger** and **0.3 saturation**. It can be cooked out of any edible mushroom at campfire, furnace and smoker.
 
 ![Grilled Mushroom Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/grilled_mushroom_crafting.png)
 
 ### Mushroom Bread
 
-**Mushroom Bread** is a new food item which generates **5 hunger** and **0.3 saturation**. It can be crafted with 3 mushrooms of any type.
+**Mushroom Bread** is a new food item which generates **5 hunger** and **0.3 saturation**. It can be crafted with 3 edible mushrooms.
 
 ![Mushroom Bread Crafting](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/mushroom_bread_crafting.png)
