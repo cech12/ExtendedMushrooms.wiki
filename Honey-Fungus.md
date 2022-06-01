@@ -43,8 +43,12 @@ The stem of a big Honey Fungus can be used as wood. You do not need a tool with 
 
 ![Honey Blob to Sugar](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honey_blob_to_sugar.png)
 
-## Honey Shred
+## Honeycomb Shred
 
-**Honey Shred** can be optained by breaking [Honey Fungus Caps](#honey-fungus-cap) and can be crafted to Honeycomb.
+**Honeycomb Shred** can be optained by breaking [Honey Fungus Caps](#honey-fungus-cap) and can be crafted to Honeycomb.
 
-![Honey Shreds to Honeycomb](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honey_shreds_to_comb.png)
+![Honeycomb Shreds to Honeycomb](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honeycomb_shreds_to_comb.png)
+
+Honeycombs can also be crafted back to 4 **Honeycomb Shreds**.
+
+![Honeycomb to Honeycomb Shreds](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honeycomb_shreds.png)
