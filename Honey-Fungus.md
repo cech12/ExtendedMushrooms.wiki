@@ -14,7 +14,7 @@ A **Tipped Arrow (Slowness)** can be crafted with a **Honey Fungus** and an **Ar
 
 ## Honey Fungus Cap
 
-You can find Honey Fungus Cap blocks on top of a big Honey Fungus. They spawn Slowness effect clouds randomly on the ground below. When breaking a Honey Fungus Cap block it drops Honey Fungus by chance (1:9 one, 1:9 two, else none), 1-2 [Honey Blobs](#honey-blob) (with Fortune up to 3). To optain a Honey Fungus Cap block you need Shears (configurable) or a tool with Silk Touch enchantment. A Honey Fungus Cap block can be used as vanilla orange wool and you can craft these specific blocks:
+You can find Honey Fungus Cap blocks on top of a big Honey Fungus. They spawn Slowness effect clouds randomly on the ground below. When breaking a Honey Fungus Cap block it drops Honey Fungus by chance (1:9 one, 1:9 two, else none), 1-2 [Honey Blobs](#honey-blob) (with Fortune up to 3) and 1-2 [Honey Shreds](#honey-shred) (with Fortune up to 3). To optain a Honey Fungus Cap block you need Shears (configurable) or a tool with Silk Touch enchantment. A Honey Fungus Cap block can be used as vanilla orange wool and you can craft these specific blocks:
 
 * Honey Fungus Cap Button
 * Honey Fungus Cap Carpet
@@ -42,3 +42,9 @@ The stem of a big Honey Fungus can be used as wood. You do not need a tool with 
 ![Honey Blobs to Honey Bottle](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honey_blobs_to_bottle.png)
 
 ![Honey Blob to Sugar](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honey_blob_to_sugar.png)
+
+## Honey Shred
+
+**Honey Shred** can be optained by breaking [Honey Fungus Caps](#honey-fungus-cap) and can be crafted to Honeycomb.
+
+![Honey Shreds to Honeycomb](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honey_shreds_to_comb.png)
