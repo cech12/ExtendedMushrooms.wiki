@@ -2,7 +2,7 @@
 
 ![Honey Fungus Variants](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/honey_fungus.png)
 
-**Honey Fungus** is an orange mushroom with a tranlucent design. Its caps act similar to a Honey Block without the sliding feature. **Honey Fungus** has 2 different variants: mushroom, big mushroom.
+**Honey Fungus** is an orange mushroom with a translucent design. Its caps act similar to a Honey Block without the sliding feature. **Honey Fungus** has 2 different variants: mushroom, big mushroom.
 
 ## Honey Fungus Usage
 
