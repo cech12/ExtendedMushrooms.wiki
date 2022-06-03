@@ -1,0 +1,72 @@
+TODO: Image
+
+The **Fairy Ring** is a new crafting variant that allows you to combine items with the power of mushrooms. Place 8 mushrooms (tag: "forge:mushrooms") in a circle to create a **Fairy Ring**. Then you can throw items in the middle of the ring to unite them. When a correct [recipe](#recipes) is found, mystical sounds will play, glittering particles will appear, and the items will magically fuse together while floating.
+
+Entering the **Fairy Ring** will cancel any running crafting process and give you all contained items back.
+
+## Recipes
+
+All recipes are shown in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei).
+
+### [Glowshroom](glowshroom)
+![Glowshroom Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/glowshroom.png)
+
+* any Mushroom
+* Glowstone
+* Golden Carrot
+* Lapis Lazuli
+
+### [Honey Fungus](honey-fungus)
+![Honey Fungus Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/honey_fungus.png)
+
+* any Mushroom
+* Honeycomb
+* Bottle of Honey
+* Orange Dye
+
+### [Poisonous Mushroom](poisonous-mushroom)
+![Poisonous Mushroom Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/poisonous_mushroom.png)
+
+* any Mushroom
+* Nether Wart
+* Spider Eye
+* Purple Dye
+
+### [Slime Fungus](slime-fungus)
+![Slime Fungus Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/slime_fungus.png)
+
+* any Mushroom
+* Slime Block
+* Rabbit Foot
+* Lime Dye
+
+### Dead Bush
+![Dead Bush Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/dead_bush.png)
+
+* any Sapling
+
+### Fermented Spider Eye
+![Fermented Spider Eye Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/fermented_spider_eye.png)
+
+* Spider Eye
+* Sugar
+
+### Infested Flower
+![Infested Flower Eye Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/infested_flower.png)
+
+* any Flower
+
+### Infested Grass
+![Infested Grass Eye Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/infested_grass.png)
+
+* Grass
+
+### Mycelium
+![Mycelium Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/mycelium.png)
+
+* Dirt
+
+### Rotten Flesh
+![Rotten Flesh Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/rotten_flesh.png)
+
+* any raw meat
