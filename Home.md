@@ -1,10 +1,6 @@
-This is a **Minecraft Forge** mod for version 1.15.2 and change some **mushroom behaviour** and adds mushroom related **blocks, items, entities and recipes**.
+This is a **Minecraft Forge** mod that changes some **mushroom behaviour** and adds mushroom related **crafting variant, blocks, items, entities and recipes**.
 
 ![Logo](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.15/material/store.png)
-
-## Installation
-
-To use all features it is recommended to install [MixinBootstrap](https://www.curseforge.com/minecraft/mc-mods/mixinbootstrap).
 
 ## Behaviour:
 
@@ -19,6 +15,10 @@ The blocks of a **Huge Mushroom** have also a changed behaviour. **Mushroom Stem
 
 By placing 4 mushrooms in a 2x2 area, a mega mushroom can grow.  
 
+## Crafting:
+
+The [Fairy Ring](fairy-ring) is a new crafting variant.
+
 ## Entities:
 
 [Baashrooms (Mushroom Sheeps)](baashroom) are added to the game.
@@ -29,7 +29,9 @@ This mod adds multiple blocks to the game. For more details see the following pa
 
 * [Mushroom Wood](mushroom-wood)
 * [Glowshroom](glowshroom)
+* [Honey Fungus](honey-fungus)
 * [Poisonous Mushroom](poisonous-mushroom)
+* [Slime Fungus](slime-fungus)
 * Infested Flower (foliage that is generated in mushroom biomes) (brown color)
 * Infested Grass (foliage that is generated in mushroom biomes)
 
@@ -38,4 +40,7 @@ This mod adds multiple blocks to the game. For more details see the following pa
 This mod adds some items to the game. For more details see the following pages:
 
 * [Glowstone Crumbs](glowshroom#glowstone-crumbs)
+* [Honey Blobs](honey-fungus#honey-blob)
+* [Honeycomb Shreds](honey-fungus#honey-shred)
+* [Slime Blobs](slime-fungus#slime-blob)
 * [Items](items)
