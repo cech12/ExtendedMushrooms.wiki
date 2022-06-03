@@ -1,6 +1,12 @@
 TODO: Image
 
-The **Fairy Ring** is a new crafting variant that allows you to combine items with the power of mushrooms. Place 8 mushrooms (tag: "forge:mushrooms") in a circle to create a **Fairy Ring**. Hint: Mushrooms can be placed on mycelium or in dark areas. The 4 blocks inside the **Fairy Ring** must be empty and need a solid block underneath them. You can recognize a **Fairy Ring** on the root network.
+The **Fairy Ring** is a new crafting variant that allows you to combine items with the power of mushrooms. 
+
+## Creation
+
+Place 8 mushrooms (tag: "forge:mushrooms") in a circle to create a **Fairy Ring**. Hint: Mushrooms can be placed on mycelium or in dark areas. The 4 blocks inside the **Fairy Ring** must be empty and need a solid block underneath them. You can recognize a **Fairy Ring** on the root network.
+
+## Behaviour
 
 You can throw items in the middle of the Fairy Ring to unite them. When a correct [recipe](#recipes) is found, mystical sounds will play, glittering particles will appear, and the items will magically fuse together while floating.
 
