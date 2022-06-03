@@ -6,6 +6,12 @@
 
 A **Poisonous Mushroom** spawns poison effect clouds at contact or after it has been broken.
 
+### Crafting
+
+A **Poisonous Mushroom** can be crafted in the [Fairy Ring](fairy-ring#poisonous-mushroom) since 1.16.5-1.7.0.0.
+
+### Usge
+
 **Poisonous Mushroom** can be used in some crafting recipes. 
 
 A **Tipped Arrow (Poison)** can be crafted with a **Poisonous Mushroom** and an **Arrow**.
