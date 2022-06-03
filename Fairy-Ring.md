@@ -11,7 +11,7 @@ All recipes are shown in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)
 ### [Glowshroom](glowshroom)
 ![Glowshroom Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/glowshroom.png)
 
-* any Mushroom
+* any Mushroom (Tag: "forge:mushrooms")
 * Glowstone
 * Golden Carrot
 * Lapis Lazuli
@@ -19,7 +19,7 @@ All recipes are shown in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)
 ### [Honey Fungus](honey-fungus)
 ![Honey Fungus Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/honey_fungus.png)
 
-* any Mushroom
+* any Mushroom (Tag: "forge:mushrooms")
 * Honeycomb
 * Bottle of Honey
 * Orange Dye
@@ -27,7 +27,7 @@ All recipes are shown in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)
 ### [Poisonous Mushroom](poisonous-mushroom)
 ![Poisonous Mushroom Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/poisonous_mushroom.png)
 
-* any Mushroom
+* any Mushroom (Tag: "forge:mushrooms")
 * Nether Wart
 * Spider Eye
 * Purple Dye
@@ -35,7 +35,7 @@ All recipes are shown in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)
 ### [Slime Fungus](slime-fungus)
 ![Slime Fungus Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/slime_fungus.png)
 
-* any Mushroom
+* any Mushroom (Tag: "forge:mushrooms")
 * Slime Block
 * Rabbit Foot
 * Lime Dye
@@ -43,18 +43,18 @@ All recipes are shown in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)
 ### Dead Bush
 ![Dead Bush Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/dead_bush.png)
 
-* any Sapling
+* any Sapling (Tag: "minecraft:saplings")
 
 ### Fermented Spider Eye
 ![Fermented Spider Eye Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/fermented_spider_eye.png)
 
-* Spider Eye
 * Sugar
+* Spider Eye
 
 ### Infested Flower
 ![Infested Flower Eye Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/infested_flower.png)
 
-* any Flower
+* any Flower (Tag: "minecraft:flowers")
 
 ### Infested Grass
 ![Infested Grass Eye Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/infested_grass.png)
@@ -69,4 +69,4 @@ All recipes are shown in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei)
 ### Rotten Flesh
 ![Rotten Flesh Recipe](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring/rotten_flesh.png)
 
-* any raw meat
+* any raw meat (Tag: "forge:raw_meat")
