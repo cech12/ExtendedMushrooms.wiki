@@ -4,11 +4,13 @@
 
 **Slime Fungus** is a lime mushroom with a translucent design. Its caps act similar to a Slime Block. **Slime Fungus** has 2 different variants: mushroom, big mushroom.
 
-## Crafting
+## Slime Fungus
+
+### Crafting
 
 A **Slime Fungus** can be crafted in the [Fairy Ring](fairy-ring#slime-fungus).
 
-## Usage
+### Usage
 
 **Slime Fungus** can be used in some crafting recipes. 
 
