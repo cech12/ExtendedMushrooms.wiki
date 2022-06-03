@@ -2,7 +2,13 @@
 
 **Glowshroom** is a blue mushroom with yellow dots which emits light. Each related block has a **light value of 8**. **Glowshroom** has 3 different variants: mushroom, big mushroom, mega mushroom.
 
-## Glowshroom Usage
+## Glowshroom
+
+### Crafting
+
+A **Glowshroom** can be crafted in the [Fairy Ring](fairy-ring#glowshroom) since 1.16.5-1.7.0.0.
+
+### Usage
 
 **Glowshroom** can be used in some crafting recipes. 
 
