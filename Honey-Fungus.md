@@ -4,7 +4,11 @@
 
 **Honey Fungus** is an orange mushroom with a translucent design. Its caps act similar to a Honey Block without the sliding feature. **Honey Fungus** has 2 different variants: mushroom, big mushroom.
 
-## Honey Fungus Usage
+## Crafting
+
+A **Honey Fungus** can be crafted in the [Fairy Ring](fairy-ring#honey-fungus).
+
+## Usage
 
 **Honey Fungus** can be used in some crafting recipes. 
 
