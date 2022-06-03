@@ -1,3 +1,5 @@
+**Available since 1.16.5-1.7.0.0.**
+
 TODO: Image
 
 The **Fairy Ring** is a new crafting variant that allows you to combine items with the power of mushrooms. 
