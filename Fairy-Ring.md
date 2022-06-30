@@ -1,6 +1,6 @@
 **Available since 1.16.5-1.7.0.0.**
 
-TODO: Image
+![Fairy Ring](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/fairy_ring.png)
 
 The **Fairy Ring** is a new crafting variant that allows you to combine items with the power of mushrooms. 
 
