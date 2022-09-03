@@ -44,3 +44,11 @@ This mod adds some items to the game. For more details see the following pages:
 * [Honeycomb Shreds](honey-fungus#honey-shred)
 * [Slime Blobs](slime-fungus#slime-blob)
 * [Items](items)
+
+## Compatibility
+
+### [Enhanced Mushrooms](https://github.com/teamauroramods/EnhancedMushrooms)
+Multiple players have tested the compatibility and in general it is compatible. Some recipes could overlap which can be fixed by using a mod like [Polymorph](https://github.com/illusivesoulworks/polymorph).
+
+### Wood related mods:
+Since mod version 3.0.0.0 Extended Mushrooms is official compatible with [Every Compat](https://github.com/MehVahdJukaar/WoodGood) to be compatible with multiple mods which add wood related blocks and recipes.
