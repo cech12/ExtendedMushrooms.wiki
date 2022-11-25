@@ -38,4 +38,4 @@ The big Slime Fungus uses the same wood type as the [Poisonous Mushroom](poisono
 
 Slime Balls can also be crafted back to 4 **Slime Blobs**.
 
-![Slime Ball to Slime Blobs](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/slime_blobs.png)
+![Slime Ball to Slime Blobs](https://raw.githubusercontent.com/cech12/ExtendedMushrooms/1.16/material/slime_blobs_crafting.png)
