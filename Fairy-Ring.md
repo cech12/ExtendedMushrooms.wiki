@@ -6,7 +6,17 @@ The **Fairy Ring** is a new crafting variant that allows you to combine items wi
 
 ## Creation
 
-Place 8 mushrooms (tag: "forge:mushrooms") in a circle to create a **Fairy Ring**. Hint: Mushrooms can be placed on mycelium or in dark areas. The 4 blocks inside the **Fairy Ring** must be empty and need a solid block underneath them. You can recognize a **Fairy Ring** on the root network.
+Place 8 mushrooms or fungi (see version differences) in a circle to create a **Fairy Ring**. Hint: Mushrooms can be placed on mycelium or in dark areas. The 4 blocks inside the **Fairy Ring** must be empty and need a solid block underneath them. You can recognize a **Fairy Ring** on the root network.
+
+### Version differences
+
+**since 1.19.4-3.2.0.0**
+
+Mushrooms or fungi of the item tag "extendedmushrooms:fairy_ring_mushrooms" can form a fairy ring. This tag contains the item tags "forge:mushrooms" (all mushrooms) and "forge:fungi" (crimson fungus, warped fungus) by default.
+
+**before 1.19.4-3.2.0.0**
+
+Blocks which are subclasses of "MushroomBlock" can form a fairy ring.
 
 ## Behaviour
 
