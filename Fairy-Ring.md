@@ -12,11 +12,11 @@ Place 8 mushrooms or fungi (see version differences) in a circle to create a **F
 
 **since 1.19.4-3.2.0.0**
 
-Mushrooms or fungi of the item tag "extendedmushrooms:fairy_ring_mushrooms" can form a fairy ring. This tag contains the item tags "forge:mushrooms" (all mushrooms) and "forge:fungi" (crimson fungus, warped fungus) by default.
+Mushrooms or fungi of the item tag "extendedmushrooms:fairy_ring_mushrooms" can form a Fairy Ring. This tag contains the item tags "forge:mushrooms" (all mushrooms) and "forge:fungi" (crimson fungus, warped fungus) by default.
 
 **before 1.19.4-3.2.0.0**
 
-Blocks which are subclasses of "MushroomBlock" can form a fairy ring.
+Blocks which are subclasses of "MushroomBlock" can form a Fairy Ring.
 
 ## Behaviour
 
