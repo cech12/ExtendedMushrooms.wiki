@@ -13,7 +13,9 @@ The blocks of a **Huge Mushroom** have also a changed behaviour. **Mushroom Stem
 
 ### Mega Mushrooms
 
-By placing 4 mushrooms in a 2x2 area, a mega mushroom can grow.  
+By placing 4 mushrooms in a 2x2 area, a mega mushroom can grow. 
+
+(Not every mushroom has a mega mushroom variant. Please read the single mushroom pages)
 
 ## Crafting:
 
